@@ -144,5 +144,44 @@
  ],
  "vln_ma": [
   "vln/ma0.wav"
+ ],
+ "didg": {
+  "cs2": "didg/cs2.wav"
+ },
+ "toot": {
+  "gs2": "toot/gs2.wav",
+  "e3": "toot/e3.wav",
+  "e4": "toot/e4.wav"
+ },
+ "didg_bd": [
+  "didg/bd0.wav",
+  "didg/bd1.wav",
+  "didg/bd2.wav"
+ ],
+ "didg_sd": [
+  "didg/sd0.wav",
+  "didg/sd1.wav",
+  "didg/sd2.wav"
+ ],
+ "didg_hh": [
+  "didg/hh0.wav",
+  "didg/hh1.wav",
+  "didg/hh2.wav",
+  "didg/hh3.wav"
+ ],
+ "didg_cb": [
+  "didg/cb0.wav",
+  "didg/cb1.wav",
+  "didg/cb2.wav"
+ ],
+ "didg_fx": [
+  "didg/fx0.wav"
+ ],
+ "didg_loop": [
+  "didg/loop0.wav",
+  "didg/loop1.wav",
+  "didg/loop2.wav",
+  "didg/loop3.wav",
+  "didg/loop4.wav"
  ]
 }
