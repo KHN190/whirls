@@ -103,38 +103,26 @@ pitched('arcof', vfiles('LLVln_ArcoVib_*_f.wav'), 6.0, 6, 1.5)
 pitched('pizz', vfiles('LLVln_Pizz_*_p_RR1.wav', 'LLVln_Pizz_*_f*.wav'), 1.6, 1, .5)
 # violin played as percussion (PhonosUPF "violin percussion", maronid "snap-pizz": freesound HQ previews, 44.1 kHz)
 fs = lambda i, t0=0.0: load(os.path.join(SRC, 'fs', f'{i}.wav'))[int(t0 * SR):]
-hits('vln_bd', [(fs(494657), .4, .15)])            # a knock on the body
-hits('vln_sd', [(fs(494543), .3, .12)])            # slap
-hits('vln_hh', [(fs(502314, .08), .12, .06)])      # bright col legno
-hits('vln_cb', [(fs(494546, .75), .3, .12)])       # col legno battuto
-hits('vln_cl', [(fs(661854), .3, .12)])            # snap pizzicato
-hits('vln_ma', [(fs(494546, 2.3)[:int(.3 * SR)], .3, .08)])   # col legno roll
+hits('pizz_bd', [(fs(494657), .4, .15)])            # a knock on the body
+hits('pizz_sd', [(fs(494543), .3, .12)])            # slap
+hits('pizz_hh', [(fs(502314, .08), .12, .06)])      # bright col legno
+hits('pizz_cb', [(fs(494546, .75), .3, .12)])       # col legno battuto
+hits('pizz_cl', [(fs(661854), .3, .12)])            # snap pizzicato
+hits('pizz_ma', [(fs(494546, 2.3)[:int(.3 * SR)], .3, .08)])   # col legno roll
 
-# ── didgeridoo (VCSL): one tube, so one drone (C#2) and its overblown notes (G#2 bark, E3 and E4 toots)
-G = lambda n: load(os.path.join(SRC, 'didg', f'Didgeridoo1_{n}.wav'))
-def tune(x, m):   # resample so that the note sits exactly on midi note m (measured on its loudest 150 ms, within ±2 semitones)
-    n = int(.15 * SR); c = np.cumsum(x * x); i = int(np.argmax(c[n:] - c[:-n]))
-    S = np.abs(np.fft.rfft(x[i:i + n] * np.hanning(n), 1 << 17)); ac = np.fft.irfft(S * S)   # autocorrelation
-    f = 440 * 2 ** ((m - 69) / 12); lo, hi = int(SR / f / 1.12), int(SR / f * 1.12)
-    r = (lo + int(np.argmax(ac[lo:hi]))) * f / SR
-    return resample_poly(x, 4800, int(round(r * 4800)))
-def sl(x, t, d): return x[max(int((t - .004) * SR), 0):int((t + d) * SR)]
-def keyed(name, items, a_ms, f_s):
-    J[name] = {}
-    for m, x in items:
-        x = level(fades(tune(x, m), a_ms, f_s), PITCHED_RMS, .4)
-        rel = f'{name}/{key(m)}.wav'; write(rel, x, 'p'); J[name][key(m)] = rel
-p5, p6 = G('Phrase5_Main'), G('Phrase6_Main')
-keyed('didg', [(37, G('Sus2_Main')[int(.5 * SR):int(8.5 * SR)])], 40, 2.0)
-keyed('toot', [(44, G('Bark1_Main_rr3')), (52, sl(p6, 9.55, .45)), (64, sl(p5, 4.89, .5))], 2, .15)
-hits('didg_bd', [(G('Tap1_Main_rr16'), .25, .1), (sl(p5, 2.19, .5), .4, .2), (sl(p5, 9.73, .8), .5, .3)])
-hits('didg_sd', [(G('Bark1_Main_rr3'), .4, .15), (sl(p5, .61, .6), .4, .15), (sl(p5, 9.18, .55), .4, .15)])
-hits('didg_hh', [(sl(p6, t, .15), .12, .06) for t in (2.69, 3.67, 3.98, 6.64)])
-hits('didg_cb', [(G('Short1_Main_rr2'), .35, .12), (sl(p6, 4.13, .47), .4, .15), (sl(p6, 8.16, .47), .4, .15)])
-hits('didg_fx', [(G('BarkDown2_Main'), 2.1, .5)])
-J['didg_loop'] = []   # whole phrases, for slice / chop / striate
-for i, n in enumerate((1, 3, 5, 6, 8)):
-    rel = f'didg/loop{i}.wav'; write(rel, level(fades(G(f'Phrase{n}_Main'), 5, .1), PITCHED_RMS, .4), 'p'); J['didg_loop'].append(rel)
+# ── didgeridoo: whole takes, numbered, to be cut up with slice / chop (freesound HQ previews, 44.1 kHz)
+dg = lambda i: load(os.path.join(SRC, 'didg', f'{i}.wav'))
+wob = dg(394869)                                     # musicbrain "didge_rhythmic-wobble" (CC BY 4.0): two breaths
+takes = [wob[:int(21.3 * SR)], wob[int(21.4 * SR):]]
+takes += [dg(i) for i in (748750, 748748, 748749)]   # Robo9418 (CC BY 4.0): wobble and rasp, rasp, call
+takes += [dg(i) for i in (275299, 275292, 275291,    # dylanbigdaddy (CC0): song 1-3,
+                          275298, 275297, 275300,    #   rolling R 2-4,
+                          275293, 275296, 275295,    #   howl 1-3,
+                          275290, 275289, 275294)]   #   drone 3-4, end 6
+J['didg'] = []
+for i, x in enumerate(takes):
+    x = x[onset(x):]; x = x[:len(x) - onset(x[::-1])]
+    rel = f'didg/{i}.wav'; write(rel, level(fades(x, 5, .05), PITCHED_RMS, .4), 'p'); J['didg'].append(rel)
 
 J = {'_base': 'https://raw.githubusercontent.com/KHN190/whirls/main/', **J}
 json.dump(J, open(os.path.join(OUT, 'strudel.json'), 'w'), indent=1)

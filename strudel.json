@@ -127,61 +127,41 @@
   "a6": "pizz/a6.wav",
   "c7": "pizz/c7.wav"
  },
- "vln_bd": [
-  "vln/bd0.wav"
+ "pizz_bd": [
+  "pizz/bd0.wav"
  ],
- "vln_sd": [
-  "vln/sd0.wav"
+ "pizz_sd": [
+  "pizz/sd0.wav"
  ],
- "vln_hh": [
-  "vln/hh0.wav"
+ "pizz_hh": [
+  "pizz/hh0.wav"
  ],
- "vln_cb": [
-  "vln/cb0.wav"
+ "pizz_cb": [
+  "pizz/cb0.wav"
  ],
- "vln_cl": [
-  "vln/cl0.wav"
+ "pizz_cl": [
+  "pizz/cl0.wav"
  ],
- "vln_ma": [
-  "vln/ma0.wav"
+ "pizz_ma": [
+  "pizz/ma0.wav"
  ],
- "didg": {
-  "cs2": "didg/cs2.wav"
- },
- "toot": {
-  "gs2": "toot/gs2.wav",
-  "e3": "toot/e3.wav",
-  "e4": "toot/e4.wav"
- },
- "didg_bd": [
-  "didg/bd0.wav",
-  "didg/bd1.wav",
-  "didg/bd2.wav"
- ],
- "didg_sd": [
-  "didg/sd0.wav",
-  "didg/sd1.wav",
-  "didg/sd2.wav"
- ],
- "didg_hh": [
-  "didg/hh0.wav",
-  "didg/hh1.wav",
-  "didg/hh2.wav",
-  "didg/hh3.wav"
- ],
- "didg_cb": [
-  "didg/cb0.wav",
-  "didg/cb1.wav",
-  "didg/cb2.wav"
- ],
- "didg_fx": [
-  "didg/fx0.wav"
- ],
- "didg_loop": [
-  "didg/loop0.wav",
-  "didg/loop1.wav",
-  "didg/loop2.wav",
-  "didg/loop3.wav",
-  "didg/loop4.wav"
+ "didg": [
+  "didg/0.wav",
+  "didg/1.wav",
+  "didg/2.wav",
+  "didg/3.wav",
+  "didg/4.wav",
+  "didg/5.wav",
+  "didg/6.wav",
+  "didg/7.wav",
+  "didg/8.wav",
+  "didg/9.wav",
+  "didg/10.wav",
+  "didg/11.wav",
+  "didg/12.wav",
+  "didg/13.wav",
+  "didg/14.wav",
+  "didg/15.wav",
+  "didg/16.wav"
  ]
 }

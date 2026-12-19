@@ -8,11 +8,8 @@ await samples('github:KHN190/whirls')
 $: note("<[a2,e3,c4] [f2,c3,a3]>").s("felt").release(1)
 $: note("a4 [c5 e5] ~ g4").s("arco").attack(.05).release(.6)
 $: note("a3 e4 a4 c5").s("pizz")
-$: s("bd*2, ~ sd, hh*8").bank("felt")     // or .bank("vln")
-$: note("c#2").s("didg").clip(1)             // drone
-$: note("g#2 e3 ~ e4").s("toot")   // overblown notes
-$: s("bd*2, ~ sd, hh*8, ~ cb").bank("didg")
-$: s("loop:2").bank("didg").slice(8, "0 3 5 3")
+$: s("bd*2, ~ sd, hh*8").bank("felt")     // or .bank("pizz")
+$: s("didg:0").slice(32, "0 3 5 3 8 3 5 11")  // didg:0 … didg:16
 ```
 
 Pitched sounds are multisampled: Strudel picks the nearest recording and repitches it.
@@ -27,11 +24,11 @@ Mono, 16 bit, 44.1 kHz. Normalized:
 
 Notes of one instrument are even across the keyboard.
 
-## Sources (all CC0)
+## Sources (CC0 unless noted)
 
 - [Versilian Community Sample Library](https://github.com/sgossner/VCSL).
 - [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE), Solo Violin.
 - Violin percussion: freesound.
-- Didgeridoo: [VCSL]((https://github.com/sgossner/VCSL)). Repitched on C#2.
+- Didgeridoo: freesound.
 
 `tools/build.py` rebuilds everything from the originals.
