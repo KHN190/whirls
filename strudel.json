@@ -1,0 +1,148 @@
+{
+ "_base": "https://raw.githubusercontent.com/KHN190/whirls/main/",
+ "felt": {
+  "cs0": "felt/cs0.wav",
+  "ds0": "felt/ds0.wav",
+  "f0": "felt/f0.wav",
+  "g0": "felt/g0.wav",
+  "a0": "felt/a0.wav",
+  "b0": "felt/b0.wav",
+  "cs1": "felt/cs1.wav",
+  "ds1": "felt/ds1.wav",
+  "f1": "felt/f1.wav",
+  "g1": "felt/g1.wav",
+  "a1": "felt/a1.wav",
+  "b1": "felt/b1.wav",
+  "cs2": "felt/cs2.wav",
+  "ds2": "felt/ds2.wav",
+  "f2": "felt/f2.wav",
+  "g2": "felt/g2.wav",
+  "a2": "felt/a2.wav",
+  "b2": "felt/b2.wav",
+  "cs3": "felt/cs3.wav",
+  "ds3": "felt/ds3.wav",
+  "f3": "felt/f3.wav",
+  "g3": "felt/g3.wav",
+  "a3": "felt/a3.wav",
+  "b3": "felt/b3.wav",
+  "cs4": "felt/cs4.wav",
+  "ds4": "felt/ds4.wav",
+  "f4": "felt/f4.wav",
+  "g4": "felt/g4.wav",
+  "a4": "felt/a4.wav",
+  "b4": "felt/b4.wav",
+  "cs5": "felt/cs5.wav",
+  "ds5": "felt/ds5.wav",
+  "f5": "felt/f5.wav",
+  "g5": "felt/g5.wav",
+  "a5": "felt/a5.wav",
+  "b5": "felt/b5.wav",
+  "cs6": "felt/cs6.wav",
+  "ds6": "felt/ds6.wav",
+  "f6": "felt/f6.wav",
+  "g6": "felt/g6.wav",
+  "a6": "felt/a6.wav",
+  "b6": "felt/b6.wav",
+  "c7": "felt/c7.wav"
+ },
+ "felt_bd": [
+  "felt/bd0.wav",
+  "felt/bd1.wav",
+  "felt/bd2.wav",
+  "felt/bd3.wav"
+ ],
+ "felt_sd": [
+  "felt/sd0.wav",
+  "felt/sd1.wav",
+  "felt/sd2.wav"
+ ],
+ "felt_hh": [
+  "felt/hh0.wav",
+  "felt/hh1.wav",
+  "felt/hh2.wav",
+  "felt/hh3.wav"
+ ],
+ "felt_oh": [
+  "felt/oh0.wav",
+  "felt/oh1.wav"
+ ],
+ "felt_cb": [
+  "felt/cb0.wav",
+  "felt/cb1.wav"
+ ],
+ "felt_cl": [
+  "felt/cl0.wav",
+  "felt/cl1.wav"
+ ],
+ "felt_rim": [
+  "felt/rim0.wav",
+  "felt/rim1.wav"
+ ],
+ "arco": {
+  "g3": "arco/g3.wav",
+  "a3": "arco/a3.wav",
+  "c4": "arco/c4.wav",
+  "e4": "arco/e4.wav",
+  "g4": "arco/g4.wav",
+  "a4": "arco/a4.wav",
+  "c5": "arco/c5.wav",
+  "e5": "arco/e5.wav",
+  "g5": "arco/g5.wav",
+  "a5": "arco/a5.wav",
+  "c6": "arco/c6.wav",
+  "e6": "arco/e6.wav",
+  "g6": "arco/g6.wav",
+  "a6": "arco/a6.wav",
+  "c7": "arco/c7.wav"
+ },
+ "arcof": {
+  "g3": "arcof/g3.wav",
+  "a3": "arcof/a3.wav",
+  "c4": "arcof/c4.wav",
+  "e4": "arcof/e4.wav",
+  "g4": "arcof/g4.wav",
+  "a4": "arcof/a4.wav",
+  "c5": "arcof/c5.wav",
+  "e5": "arcof/e5.wav",
+  "g5": "arcof/g5.wav",
+  "a5": "arcof/a5.wav",
+  "c6": "arcof/c6.wav",
+  "e6": "arcof/e6.wav",
+  "g6": "arcof/g6.wav",
+  "a6": "arcof/a6.wav",
+  "c7": "arcof/c7.wav"
+ },
+ "pizz": {
+  "g3": "pizz/g3.wav",
+  "a3": "pizz/a3.wav",
+  "c4": "pizz/c4.wav",
+  "e4": "pizz/e4.wav",
+  "g4": "pizz/g4.wav",
+  "a4": "pizz/a4.wav",
+  "c5": "pizz/c5.wav",
+  "e5": "pizz/e5.wav",
+  "g5": "pizz/g5.wav",
+  "a5": "pizz/a5.wav",
+  "e6": "pizz/e6.wav",
+  "a6": "pizz/a6.wav",
+  "c7": "pizz/c7.wav"
+ },
+ "vln_bd": [
+  "vln/bd0.wav"
+ ],
+ "vln_sd": [
+  "vln/sd0.wav"
+ ],
+ "vln_hh": [
+  "vln/hh0.wav"
+ ],
+ "vln_cb": [
+  "vln/cb0.wav"
+ ],
+ "vln_cl": [
+  "vln/cl0.wav"
+ ],
+ "vln_ma": [
+  "vln/ma0.wav"
+ ]
+}
